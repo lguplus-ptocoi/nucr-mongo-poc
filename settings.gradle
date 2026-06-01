@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        maven {
+            allowInsecureProtocol = true
+            if(settings.ext.find('nexusUrl')) {
+                url = "${nexusUrl}"
+            }else{
+                url = "http://172.23.15.43:8080/repository/ngup-public/"
+            }
+        }
+    }
+}
+rootProject.name = 'nucr_poc'

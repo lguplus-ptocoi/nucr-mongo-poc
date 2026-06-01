@@ -1,0 +1,47 @@
+### Gradle ###
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+gen/
+
+# IntelliJ IDEA AI Assistant
+.idea/ai_assistant_tasks.xml
+.idea/shelf/
+
+### Java & Spring Boot ###
+*.log
+*.class
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+### OS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+### Junie ###
+# 로컬 세션, 메모리 및 개인 설정 무시
+.junie/memory/
+.junie/logs/
+.junie/sessions/
+.junie/misc/
+.junie/secure_credentials.json
+.junie/settings.json
+
+# 하지만 AGENTS.md, mcp.json 등 공유 설정은 커밋될 수 있도록 함
+# (이미 상단에서 .junie/ 전체를 무시하지 않았으므로 위 파일들만 특정하여 무시)
